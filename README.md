@@ -10,6 +10,10 @@ A scheduled Claude task checks the deals every Sunday and Wednesday morning and 
 
 If the deals ever go more than five days without a refresh, this repo opens an issue called "Deals are late".
 
+## Help on the page
+
+Cash starts at $0 so people enter their own. "Watch how it works" plays the how-to video. Each "?" opens a short explanation by tap, keyboard or hover; the words are in `WHY` in `index.html`. If the layout changes a lot, the video needs filming again.
+
 ## Categories and super savers
 
 The category buttons group the `cat` values: Food is "Food & snacks" and "Meat", Household is "Laundry & home" and "Home", and the rest match by name. A deal gets the orange tag when its real cost, after coupons and rewards, is 70% or more below the regular price, all the way down to free.
@@ -29,7 +33,7 @@ The box at the bottom of the site opens an issue here titled "Deal tip", "Store 
 - `data/zip/`: ZIP code to city and map point, split by the first digit
 - `data/near/`: store map points for 27 chains, split into map squares, so the site can find the nearest store without sending the ZIP code anywhere
 - `scripts/check.mjs`: checks the deals before they go live
-- `img/`: logo (light, dark and one-line) and the 3D tag
+- `img/`: logo (light, dark and one-line) and the 3D tag, plus the how-to video and its pictures (`how-to.mp4`, `how-to.webp`, `how-to-poster.webp`)
 - `sw.js`, `manifest.webmanifest`, `icons/`: offline copy and home screen icon
 - `.github/workflows/site.yml`: check, publish and late alarm
 
