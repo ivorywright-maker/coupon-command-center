@@ -14,6 +14,10 @@ If the deals ever go more than five days without a refresh, this repo opens an i
 
 On the site, type a store in "Add any store". If it already has deals, they show up right away. If it doesn't, "Request its deals on GitHub" opens an issue here titled "Store request: NAME". The next refresh looks for that store's deals and closes the issue once they're on the site.
 
+## Suggestions
+
+The box at the bottom of the site opens an issue here titled "Deal tip", "Store request" or "Idea". Deal tips are checked against other sites before they go on the list. Ideas are passed to the owner.
+
 ## Files
 
 - `index.html`: the whole site
@@ -36,6 +40,8 @@ On the site, type a store in "Add any store". If it already has deals, they show
 | `area` | `store`, or `online` for the Online tab |
 | `online` | `true` when a store deal can also be ordered online |
 | `seen` | Online deals only: the day the price was read. They drop off after five days |
+| `src`, `url` | The site or store page the deal was read on |
+| `also` | Other sites that list the same price, as `{src, url}`. The site shows "2 sites agree" |
 | `exp` | Last day, or empty if none is posted |
 | `group` | Deals that share one coupon or reward, so only one can be picked |
 

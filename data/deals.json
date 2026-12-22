@@ -24,7 +24,13 @@
    "how": "$5.99 each, clip CVS $6 Optic White coupon, get $5 ExtraBucks (1 per week). $0.49 each.",
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
-   "tax": true
+   "tax": true,
+   "also": [
+    {
+     "src": "Living Rich With Coupons",
+     "url": "https://www.livingrichwithcoupons.com/2026/12/cvs-coupon-deals-week-of-12-20-12-26.html"
+    }
+   ]
   },
   {
    "id": "1220-c2",
@@ -45,7 +51,13 @@
    "how": "Clip CVS $4 off 2 Neutrogena wipes, get $7 ExtraBucks (1 per week). $1.49 each.",
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
-   "tax": true
+   "tax": true,
+   "also": [
+    {
+     "src": "Living Rich With Coupons",
+     "url": "https://www.livingrichwithcoupons.com/cvs-coupons"
+    }
+   ]
   },
   {
    "id": "1220-c3",
@@ -87,7 +99,13 @@
    "how": "Clip CVS $3 coupon, get $3 ExtraBucks. $0.99 each.",
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
-   "tax": true
+   "tax": true,
+   "also": [
+    {
+     "src": "Living Rich With Coupons",
+     "url": "https://www.livingrichwithcoupons.com/2026/12/cvs-coupon-deals-week-of-12-20-12-26.html"
+    }
+   ]
   },
   {
    "id": "1220-c5",
@@ -108,7 +126,13 @@
    "how": "Clip CVS $3 off 2 Crest pastes, get $3 ExtraBucks. $1 each.",
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
-   "tax": true
+   "tax": true,
+   "also": [
+    {
+     "src": "Living Rich With Coupons",
+     "url": "https://www.livingrichwithcoupons.com/2026/12/cvs-coupon-deals-week-of-12-20-12-26.html"
+    }
+   ]
   },
   {
    "id": "1220-c6",
@@ -192,7 +216,13 @@
    "how": "$6.99 each, clip CVS $4 coupon, get $5 ExtraBucks. $2.49 each.",
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
-   "tax": true
+   "tax": true,
+   "also": [
+    {
+     "src": "Living Rich With Coupons",
+     "url": "https://www.livingrichwithcoupons.com/2026/12/cvs-coupon-deals-week-of-12-20-12-26.html"
+    }
+   ]
   },
   {
    "id": "1220-c10",
@@ -213,7 +243,13 @@
    "how": "Clip CVS $3 off 2 Elvive, get $3 ExtraBucks. $2.49 each.",
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
-   "tax": true
+   "tax": true,
+   "also": [
+    {
+     "src": "Living Rich With Coupons",
+     "url": "https://www.livingrichwithcoupons.com/2026/12/cvs-coupon-deals-week-of-12-20-12-26.html"
+    }
+   ]
   },
   {
    "id": "1220-c11",
@@ -417,7 +453,13 @@
    "how": "Get $6 ExtraBucks. 15 cents a load net.",
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
-   "tax": true
+   "tax": true,
+   "also": [
+    {
+     "src": "Living Rich With Coupons",
+     "url": "https://www.livingrichwithcoupons.com/2026/12/cvs-coupon-deals-week-of-12-20-12-26.html"
+    }
+   ]
   },
   {
    "id": "1220-c23",
@@ -521,7 +563,14 @@
    "how": "$4.50 each, clip Walgreens $5 off 3 Crest/Oral-B, get $6 Register Rewards. $0.83 each.",
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
-   "tax": true
+   "tax": true,
+   "also": [
+    {
+     "src": "Deal Mama",
+     "url": "https://dealmama.com/2026/12/walgreens-shopping-scenarios-12-20-12-26/"
+    }
+   ],
+   "group": "walg-dental"
   },
   {
    "id": "1220-w2",
@@ -530,7 +579,7 @@
    "title": "Colgate MaxFresh toothpaste 6.3 oz (2)",
    "shelf": 9.58,
    "pre": 8,
-   "pay": 5,
+   "pay": 8,
    "back": [
     {
      "amount": 4,
@@ -539,10 +588,20 @@
    ],
    "exp": "2026-12-26",
    "area": "store",
-   "how": "$4 each, $5 for two after the coupon on the deal page. Get $4 Register Rewards. They count as a manufacturer coupon next trip.",
+   "how": "$4 each. Get $4 Register Rewards when you buy 2. Krazy Coupon Lady also lists a $3 coupon on its page, which would make it $5.",
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
-   "tax": true
+   "tax": true,
+   "also": [
+    {
+     "src": "Deal Mama",
+     "url": "https://dealmama.com/2026/12/walgreens-shopping-scenarios-12-20-12-26/"
+    },
+    {
+     "src": "Southern Savers",
+     "url": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/"
+    }
+   ]
   },
   {
    "id": "1220-w3",
@@ -563,7 +622,13 @@
    "how": "$7 each, clip Walgreens $4 off 2, get $4 Register Rewards. $3 each.",
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
-   "tax": true
+   "tax": true,
+   "also": [
+    {
+     "src": "Deal Mama",
+     "url": "https://dealmama.com/2026/12/walgreens-shopping-scenarios-12-20-12-26/"
+    }
+   ]
   },
   {
    "id": "1220-w4",
@@ -584,7 +649,13 @@
    "how": "2nd 50% off, get $5 Register Rewards. Michigan doesn't tax tampons.",
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
-   "tax": false
+   "tax": false,
+   "also": [
+    {
+     "src": "Deal Mama",
+     "url": "https://dealmama.com/2026/12/walgreens-shopping-scenarios-12-20-12-26/"
+    }
+   ]
   },
   {
    "id": "1220-w5",
@@ -605,7 +676,13 @@
    "how": "Clip Walgreens $2 off 1, spend $20 (before coupon), get $10 Register Rewards. Ask if $19.98 after coupon still triggers.",
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
-   "tax": true
+   "tax": true,
+   "also": [
+    {
+     "src": "Southern Savers",
+     "url": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/"
+    }
+   ]
   },
   {
    "id": "1220-w6",
@@ -647,7 +724,13 @@
    "how": "BOGO 50% off, clip Walgreens $5 off 3, get $8 Register Rewards. $3.12 each.",
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
-   "tax": true
+   "tax": true,
+   "also": [
+    {
+     "src": "Deal Mama",
+     "url": "https://dealmama.com/2026/12/walgreens-shopping-scenarios-12-20-12-26/"
+    }
+   ]
   },
   {
    "id": "1220-w8",
@@ -684,7 +767,13 @@
    "how": "$2.50 each, buy 2+. 11 cents a load.",
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
-   "tax": true
+   "tax": true,
+   "also": [
+    {
+     "src": "Southern Savers",
+     "url": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/"
+    }
+   ]
   },
   {
    "id": "1220-w10",
@@ -700,7 +789,17 @@
    "how": "Buy 1 get 2 free.",
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
-   "tax": true
+   "tax": true,
+   "also": [
+    {
+     "src": "Deal Mama",
+     "url": "https://dealmama.com/2026/12/walgreens-twist-tie-trash-bags/"
+    },
+    {
+     "src": "Southern Savers",
+     "url": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/"
+    }
+   ]
   },
   {
    "id": "1220-w11",
@@ -1595,7 +1694,7 @@
    "back": [],
    "exp": "2026-12-29",
    "area": "store",
-   "how": "99¢ a pound. Limit 2. Your total depends on the weight.",
+   "how": "99¢ a pound, and 89¢ in some areas. Limit 2. Your total depends on the weight.",
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/kroger-weekly-ad",
    "tax": false
@@ -1685,7 +1784,7 @@
    "back": [],
    "exp": "2026-12-29",
    "area": "store",
-   "how": "Buy 1 get 1 free. About 4¢ a load.",
+   "how": "99¢ a pound, and 89¢ in some areas. Limit 2. Your total depends on the weight.",
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/kroger-weekly-ad",
    "tax": true
@@ -1701,7 +1800,7 @@
    "back": [],
    "exp": "2026-12-29",
    "area": "store",
-   "how": "Buy 1 get 1 free. About 13¢ a load.",
+   "how": "99¢ a pound, and 89¢ in some areas. Limit 2. Your total depends on the weight.",
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/kroger-weekly-ad",
    "tax": true
@@ -1784,7 +1883,13 @@
    "how": "Sale price, no coupon.",
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/kroger-weekly-ad",
-   "tax": false
+   "tax": false,
+   "also": [
+    {
+     "src": "I Heart Kroger",
+     "url": "https://www.iheartkroger.com/kroger-ad-coupons-week-of-12-16-to-12-29-new-mega-sale/"
+    }
+   ]
   },
   {
    "id": "1222-k13",
@@ -1800,7 +1905,13 @@
    "how": "Sale price, no coupon.",
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/kroger-weekly-ad",
-   "tax": false
+   "tax": false,
+   "also": [
+    {
+     "src": "Kroger Krazy",
+     "url": "https://www.krogerkrazy.com/"
+    }
+   ]
   },
   {
    "id": "1222-k14",
@@ -1864,7 +1975,13 @@
    "how": "Sale price, no coupon.",
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/kroger-weekly-ad",
-   "tax": false
+   "tax": false,
+   "also": [
+    {
+     "src": "I Heart Kroger",
+     "url": "https://www.iheartkroger.com/kroger-ad-coupons-week-of-12-16-to-12-29-new-mega-sale/"
+    }
+   ]
   },
   {
    "id": "1222-k18",
@@ -2071,7 +2188,13 @@
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/target-weekly-ad",
    "tax": false,
-   "online": true
+   "online": true,
+   "also": [
+    {
+     "src": "Southern Savers",
+     "url": "https://www.southernsavers.com/target-weekly-ad-12-20-12-26/"
+    }
+   ]
   },
   {
    "id": "1222-g6",
@@ -2093,7 +2216,13 @@
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/target-weekly-ad",
    "tax": false,
-   "online": true
+   "online": true,
+   "also": [
+    {
+     "src": "Southern Savers",
+     "url": "https://www.southernsavers.com/target-weekly-ad-12-20-12-26/"
+    }
+   ]
   },
   {
    "id": "1222-g7",
@@ -2131,7 +2260,13 @@
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/target-weekly-ad",
    "tax": false,
-   "online": true
+   "online": true,
+   "also": [
+    {
+     "src": "Southern Savers",
+     "url": "https://www.southernsavers.com/target-weekly-ad-12-20-12-26/"
+    }
+   ]
   },
   {
    "id": "1222-g9",
@@ -2148,7 +2283,13 @@
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/target-weekly-ad",
    "tax": false,
-   "online": true
+   "online": true,
+   "also": [
+    {
+     "src": "Southern Savers",
+     "url": "https://www.southernsavers.com/target-weekly-ad-12-20-12-26/"
+    }
+   ]
   },
   {
    "id": "1222-g10",
@@ -2165,7 +2306,13 @@
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/target-weekly-ad",
    "tax": false,
-   "online": true
+   "online": true,
+   "also": [
+    {
+     "src": "Southern Savers",
+     "url": "https://www.southernsavers.com/target-weekly-ad-12-20-12-26/"
+    }
+   ]
   },
   {
    "id": "1222-g11",
@@ -2182,7 +2329,13 @@
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/target-weekly-ad",
    "tax": false,
-   "online": true
+   "online": true,
+   "also": [
+    {
+     "src": "Southern Savers",
+     "url": "https://www.southernsavers.com/target-weekly-ad-12-20-12-26/"
+    }
+   ]
   },
   {
    "id": "1222-g12",
@@ -2233,7 +2386,13 @@
    "src": "Krazy Coupon Lady",
    "url": "https://thekrazycouponlady.com/tips/store-hacks/target-weekly-ad",
    "tax": false,
-   "online": true
+   "online": true,
+   "also": [
+    {
+     "src": "Southern Savers",
+     "url": "https://www.southernsavers.com/target-weekly-ad-12-20-12-26/"
+    }
+   ]
   },
   {
    "id": "1222-n1",
@@ -3416,6 +3575,1418 @@
    "tax": true,
    "member": true,
    "online": true
+  },
+  {
+   "id": "1222b-w1",
+   "store": "Walgreens",
+   "cat": "Beauty",
+   "title": "Neutrogena Makeup Remover Towelettes 25 ct (2)",
+   "shelf": 11.98,
+   "pre": 11.98,
+   "pay": 7.98,
+   "back": [
+    {
+     "label": "Register Rewards",
+     "amount": 7
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "Clip $4 off 2. Get $7 Register Rewards. 49¢ each.",
+   "src": "Deal Mama",
+   "url": "https://dealmama.com/2026/12/walgreens-shopping-scenarios-12-20-12-26/",
+   "tax": true,
+   "also": [
+    {
+     "src": "Southern Savers",
+     "url": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/"
+    }
+   ]
+  },
+  {
+   "id": "1222b-w2",
+   "store": "Walgreens",
+   "cat": "Personal care",
+   "title": "Crest or Oral-B Dental Care, $4 items (3)",
+   "shelf": 12,
+   "pre": 12,
+   "pay": 7,
+   "back": [
+    {
+     "label": "Register Rewards",
+     "amount": 6
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "Clip $5 off 3. Get $6 Register Rewards. 33¢ each.",
+   "src": "Deal Mama",
+   "url": "https://dealmama.com/2026/12/walgreens-shopping-scenarios-12-20-12-26/",
+   "tax": true,
+   "also": [
+    {
+     "src": "Southern Savers",
+     "url": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/"
+    }
+   ],
+   "group": "walg-dental"
+  },
+  {
+   "id": "1222b-w3",
+   "store": "Walgreens",
+   "cat": "Personal care",
+   "title": "Gillette Razor and Venus Razor, one of each",
+   "shelf": 18.98,
+   "pre": 18.98,
+   "pay": 12.98,
+   "back": [
+    {
+     "label": "Register Rewards",
+     "amount": 8
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "Clip $3 off Gillette and $3 off Venus. Get $8 Register Rewards.",
+   "src": "Deal Mama",
+   "url": "https://dealmama.com/2026/12/walgreens-shopping-scenarios-12-20-12-26/",
+   "tax": true
+  },
+  {
+   "id": "1222b-w4",
+   "store": "Walgreens",
+   "cat": "Personal care",
+   "title": "Gillette Shave Gel 7 oz and 2 Satin Care Shave Creams",
+   "shelf": 17.97,
+   "pre": 15.47,
+   "pay": 8.47,
+   "back": [
+    {
+     "label": "Register Rewards",
+     "amount": 5
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "Clip $4 off the Gillette gel and $3 off 2 Satin Care. Get $5 Register Rewards.",
+   "src": "Deal Mama",
+   "url": "https://dealmama.com/2026/12/walgreens-shopping-scenarios-12-20-12-26/",
+   "tax": true
+  },
+  {
+   "id": "1222b-w5",
+   "store": "Walgreens",
+   "cat": "Laundry & home",
+   "title": "Febreze Small Spaces or Bathroom Air Freshener",
+   "shelf": 3.49,
+   "pre": 3.49,
+   "pay": 0.99,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "99¢ after a digital coupon. Open the deal page to see which one to clip.",
+   "src": "Deal Mama",
+   "url": "https://dealmama.com/2026/12/walgreens-febreze-small-spaces/",
+   "tax": true
+  },
+  {
+   "id": "1222b-w6",
+   "store": "Walgreens",
+   "cat": "Personal care",
+   "title": "ChapStick Holiday 3-Pack",
+   "shelf": 3.99,
+   "pre": 3.99,
+   "pay": 2.99,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "Clip the $1 coupon.",
+   "src": "Southern Savers",
+   "url": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/",
+   "tax": true,
+   "also": [
+    {
+     "src": "Deal Mama",
+     "url": "https://dealmama.com/2026/12/chapstick-holiday-lip-balm-3-pack-just-2-99-at-walgreens/"
+    }
+   ]
+  },
+  {
+   "id": "1222b-w7",
+   "store": "Walgreens",
+   "cat": "Beauty",
+   "title": "Nexxus Shampoo or Conditioner (2)",
+   "shelf": 36,
+   "pre": 36,
+   "pay": 27,
+   "back": [
+    {
+     "label": "Register Rewards",
+     "amount": 10
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "Clip $9 off 2. Get $10 Register Rewards. $8.50 each.",
+   "src": "Southern Savers",
+   "url": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/",
+   "tax": true
+  },
+  {
+   "id": "1222b-w8",
+   "store": "Walgreens",
+   "cat": "Laundry & home",
+   "title": "Angel Soft or Quilted Northern Bath Tissue (2)",
+   "shelf": 14,
+   "pre": 14,
+   "pay": 12,
+   "back": [
+    {
+     "label": "Register Rewards",
+     "amount": 5
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "2 for $14. Clip two $1 coupons and get $5 Register Rewards.",
+   "src": "Southern Savers",
+   "url": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/",
+   "tax": true
+  },
+  {
+   "id": "1222b-w9",
+   "store": "Walgreens",
+   "cat": "Laundry & home",
+   "title": "Bounty, Charmin or Puffs, $5.49 packs (4)",
+   "shelf": 21.96,
+   "pre": 21.96,
+   "pay": 19.96,
+   "back": [
+    {
+     "label": "Register Rewards",
+     "amount": 5
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "Clip $2 in coupons and get $5 Register Rewards when you buy 4.",
+   "src": "Southern Savers",
+   "url": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/",
+   "tax": true
+  },
+  {
+   "id": "1222b-w10",
+   "store": "Walgreens",
+   "cat": "Baby",
+   "title": "Huggies or Pull-Ups (3)",
+   "shelf": 31.5,
+   "pre": 31.5,
+   "pay": 28.5,
+   "back": [
+    {
+     "label": "Register Rewards",
+     "amount": 5
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "2 for $21. Clip two $1.50 coupons and get $5 Register Rewards when you buy 3.",
+   "src": "Southern Savers",
+   "url": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/",
+   "tax": true
+  },
+  {
+   "id": "1222b-w11",
+   "store": "Walgreens",
+   "cat": "Laundry & home",
+   "title": "Febreze Scented Oil Refills (2)",
+   "shelf": 19.98,
+   "pre": 19.98,
+   "pay": 19.98,
+   "back": [
+    {
+     "label": "Register Rewards",
+     "amount": 6
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "Get $6 Register Rewards when you buy 2.",
+   "src": "Southern Savers",
+   "url": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/",
+   "tax": true
+  },
+  {
+   "id": "1222b-w12",
+   "store": "Walgreens",
+   "cat": "Laundry & home",
+   "title": "Gain Laundry Detergent (2)",
+   "shelf": 8,
+   "pre": 8,
+   "pay": 7,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "2 for $8. Clip the $1 coupon.",
+   "src": "Southern Savers",
+   "url": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/",
+   "tax": true
+  },
+  {
+   "id": "1222b-w13",
+   "store": "Walgreens",
+   "cat": "Food & snacks",
+   "title": "Coca-Cola 12 oz 12-packs (5)",
+   "shelf": 59.95,
+   "pre": 23.98,
+   "pay": 29.98,
+   "back": [
+    {
+     "label": "Can deposit",
+     "amount": 6.0
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "Buy 2 get 3 free.",
+   "src": "Southern Savers",
+   "url": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/",
+   "tax": false
+  },
+  {
+   "id": "1222b-w14",
+   "store": "Walgreens",
+   "cat": "Food & snacks",
+   "title": "Dr Pepper or Canada Dry 12 oz 12-packs (5)",
+   "shelf": 59.95,
+   "pre": 23.98,
+   "pay": 29.98,
+   "back": [
+    {
+     "label": "Can deposit",
+     "amount": 6.0
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "Buy 2 get 3 free.",
+   "src": "Southern Savers",
+   "url": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/",
+   "tax": false
+  },
+  {
+   "id": "1222b-w15",
+   "store": "Walgreens",
+   "cat": "Food & snacks",
+   "title": "Celsius Energy Drink (3)",
+   "shelf": 6,
+   "pre": 6,
+   "pay": 3.75,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "3 for $6. Clip three 75¢ coupons.",
+   "src": "Southern Savers",
+   "url": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/",
+   "tax": false
+  },
+  {
+   "id": "1222b-w16",
+   "store": "Walgreens",
+   "cat": "Food & snacks",
+   "title": "Cheetos (2)",
+   "shelf": 5,
+   "pre": 5,
+   "pay": 4.5,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "2 for $5. Clip the 50¢ coupon.",
+   "src": "Southern Savers",
+   "url": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/",
+   "tax": false
+  },
+  {
+   "id": "1222b-w17",
+   "store": "Walgreens",
+   "cat": "Meat",
+   "title": "Jimmy Dean Bacon 12 oz",
+   "shelf": 3.99,
+   "pre": 3.99,
+   "pay": 3.99,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "Sale price with a free myWalgreens account.",
+   "src": "Southern Savers",
+   "url": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/",
+   "tax": false,
+   "also": [
+    {
+     "src": "Weekly Ad Book",
+     "url": "https://weeklyadbook.com/walgreens-weekly-ad/"
+    }
+   ]
+  },
+  {
+   "id": "1222b-c1",
+   "store": "CVS",
+   "cat": "Personal care",
+   "title": "Schick or Skintimate Disposable Razors 4 ct (2)",
+   "shelf": 14,
+   "pre": 14,
+   "pay": 8,
+   "back": [
+    {
+     "label": "ExtraBucks",
+     "amount": 4
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "2 for $14. Clip both $3 coupons and get $4 ExtraBucks. $2 each.",
+   "src": "Living Rich With Coupons",
+   "url": "https://www.livingrichwithcoupons.com/2026/12/cvs-coupon-deals-week-of-12-20-12-26.html",
+   "tax": true
+  },
+  {
+   "id": "1222b-c2",
+   "store": "CVS",
+   "cat": "Laundry & home",
+   "title": "Febreze Fabric Spray 16.9 or 23.6 oz",
+   "shelf": 6.49,
+   "pre": 6.49,
+   "pay": 4.49,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "Clip the $2 CVS app coupon.",
+   "src": "Living Rich With Coupons",
+   "url": "https://www.livingrichwithcoupons.com/2026/12/cvs-coupon-deals-week-of-12-20-12-26.html",
+   "tax": true
+  },
+  {
+   "id": "1222b-c3",
+   "store": "CVS",
+   "cat": "Personal care",
+   "title": "Eucerin Eczema Relief Body Cream 5 oz (2)",
+   "shelf": 25.98,
+   "pre": 25.98,
+   "pay": 25.98,
+   "back": [
+    {
+     "label": "ExtraBucks",
+     "amount": 10
+    },
+    {
+     "label": "Ibotta",
+     "amount": 6
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "Order for pickup at the $12.99 online price. Get $10 ExtraBucks, then submit both to Ibotta for $3 each.",
+   "src": "Living Rich With Coupons",
+   "url": "https://livingrichwithcoupons.com/2026/12/eucerin-eczema-relief-cream-as-low-as-4-99-each-at-cvs-reg-12-99-just-use-your-phone-ibotta.html",
+   "tax": true
+  },
+  {
+   "id": "1222b-t1",
+   "store": "Target",
+   "cat": "Food & snacks",
+   "title": "Chobani Creamer 24 oz (2)",
+   "shelf": 10,
+   "pre": 10,
+   "pay": 9,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "Add the $1 off 2 printable coupon.",
+   "src": "Southern Savers",
+   "url": "https://www.southernsavers.com/target-weekly-ad-12-20-12-26/",
+   "tax": false
+  },
+  {
+   "id": "1222b-t2",
+   "store": "Target",
+   "cat": "Food & snacks",
+   "title": "Cheez-It Crackers (2)",
+   "shelf": 7,
+   "pre": 7,
+   "pay": 5.75,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "$3.50 each when you buy 2. Add the $1.25 off 2 manufacturer coupon.",
+   "src": "Southern Savers",
+   "url": "https://www.southernsavers.com/target-weekly-ad-12-20-12-26/",
+   "tax": false
+  },
+  {
+   "id": "1222b-t3",
+   "store": "Target",
+   "cat": "Food & snacks",
+   "title": "Dunkin' Bagged Coffee (2)",
+   "shelf": 19.98,
+   "pre": 19.98,
+   "pay": 19.98,
+   "back": [
+    {
+     "label": "Ibotta",
+     "amount": 2
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "$9.99 each when you buy 2. Ibotta has up to $2 back.",
+   "src": "Southern Savers",
+   "url": "https://www.southernsavers.com/target-weekly-ad-12-20-12-26/",
+   "tax": false
+  },
+  {
+   "id": "1222b-t4",
+   "store": "Target",
+   "cat": "Food & snacks",
+   "title": "Good & Gather Butter 1 lb",
+   "shelf": 3.19,
+   "pre": 3.19,
+   "pay": 3.19,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "Sale price, no coupon.",
+   "src": "Southern Savers",
+   "url": "https://www.southernsavers.com/target-weekly-ad-12-20-12-26/",
+   "tax": false
+  },
+  {
+   "id": "1222b-t5",
+   "store": "Target",
+   "cat": "Food & snacks",
+   "title": "Good & Gather Cream Cheese 8 oz",
+   "shelf": 1.69,
+   "pre": 1.69,
+   "pay": 1.69,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "Sale price, no coupon.",
+   "src": "Southern Savers",
+   "url": "https://www.southernsavers.com/target-weekly-ad-12-20-12-26/",
+   "tax": false
+  },
+  {
+   "id": "1222b-t6",
+   "store": "Target",
+   "cat": "Food & snacks",
+   "title": "Favorite Day Ice Cream 48 oz",
+   "shelf": 3.99,
+   "pre": 3.99,
+   "pay": 3.99,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "Sale price, no coupon.",
+   "src": "Southern Savers",
+   "url": "https://www.southernsavers.com/target-weekly-ad-12-20-12-26/",
+   "tax": false
+  },
+  {
+   "id": "1222b-t7",
+   "store": "Target",
+   "cat": "Food & snacks",
+   "title": "Swanson Broth 32 oz",
+   "shelf": 1.99,
+   "pre": 1.99,
+   "pay": 1.99,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "Sale price, no coupon.",
+   "src": "Southern Savers",
+   "url": "https://www.southernsavers.com/target-weekly-ad-12-20-12-26/",
+   "tax": false
+  },
+  {
+   "id": "1222b-t8",
+   "store": "Target",
+   "cat": "Food & snacks",
+   "title": "King's Hawaiian Rolls 12 ct",
+   "shelf": 3.99,
+   "pre": 3.99,
+   "pay": 3.99,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "store",
+   "how": "Sale price, no coupon.",
+   "src": "Southern Savers",
+   "url": "https://www.southernsavers.com/target-weekly-ad-12-20-12-26/",
+   "tax": false
+  },
+  {
+   "id": "1222b-k1",
+   "store": "Kroger",
+   "cat": "Laundry & home",
+   "title": "Charmin Bath Tissue 12 Mega Rolls",
+   "shelf": 12.99,
+   "pre": 12.99,
+   "pay": 12.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "Clip the Kroger digital coupon. The price counts the $1 off you get when you buy 5 or more sale items.",
+   "src": "Passionate Penny Pincher",
+   "url": "https://passionatepennypincher.com/kroger-weekly-ad/",
+   "tax": true
+  },
+  {
+   "id": "1222b-k2",
+   "store": "Kroger",
+   "cat": "Food & snacks",
+   "title": "Kroger Butter",
+   "shelf": 1.99,
+   "pre": 1.99,
+   "pay": 1.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "As low as this price. Sizes vary, so match the shelf tag.",
+   "src": "Kroger Krazy",
+   "url": "https://www.krogerkrazy.com/",
+   "tax": false
+  },
+  {
+   "id": "1222b-k3",
+   "store": "Kroger",
+   "cat": "Food & snacks",
+   "title": "Pillsbury Brownie Mix",
+   "shelf": 0.99,
+   "pre": 0.99,
+   "pay": 0.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "As low as this price. Sizes vary, so match the shelf tag.",
+   "src": "Kroger Krazy",
+   "url": "https://www.krogerkrazy.com/",
+   "tax": false
+  },
+  {
+   "id": "1222b-k4",
+   "store": "Kroger",
+   "cat": "Food & snacks",
+   "title": "Kroger 100% Apple Juice",
+   "shelf": 1.99,
+   "pre": 1.99,
+   "pay": 1.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "As low as this price. Sizes vary, so match the shelf tag.",
+   "src": "Kroger Krazy",
+   "url": "https://www.krogerkrazy.com/",
+   "tax": false
+  },
+  {
+   "id": "1222b-k5",
+   "store": "Kroger",
+   "cat": "Food & snacks",
+   "title": "Happy Egg Free Range Eggs",
+   "shelf": 2.99,
+   "pre": 2.99,
+   "pay": 2.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "As low as this price. Sizes vary, so match the shelf tag.",
+   "src": "Kroger Krazy",
+   "url": "https://www.krogerkrazy.com/",
+   "tax": false
+  },
+  {
+   "id": "1222b-k6",
+   "store": "Kroger",
+   "cat": "Food & snacks",
+   "title": "Marie Callender's Pie",
+   "shelf": 5.99,
+   "pre": 5.99,
+   "pay": 5.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "As low as this price. Sizes vary, so match the shelf tag.",
+   "src": "Kroger Krazy",
+   "url": "https://www.krogerkrazy.com/",
+   "tax": false
+  },
+  {
+   "id": "1222b-k7",
+   "store": "Kroger",
+   "cat": "Laundry & home",
+   "title": "Snuggle Fabric Softener or Dryer Sheets",
+   "shelf": 3.49,
+   "pre": 3.49,
+   "pay": 3.49,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "As low as this price. Sizes vary, so match the shelf tag.",
+   "src": "Kroger Krazy",
+   "url": "https://www.krogerkrazy.com/",
+   "tax": true
+  },
+  {
+   "id": "1222b-k8",
+   "store": "Kroger",
+   "cat": "Food & snacks",
+   "title": "Breyers Ice Cream 48 oz",
+   "shelf": 3.49,
+   "pre": 3.49,
+   "pay": 3.49,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "Sale price, no coupon.",
+   "src": "I Heart Kroger",
+   "url": "https://www.iheartkroger.com/kroger-ad-coupons-week-of-12-16-to-12-29-new-mega-sale/",
+   "tax": false
+  },
+  {
+   "id": "1222b-k9",
+   "store": "Kroger",
+   "cat": "Food & snacks",
+   "title": "Cool Whip 8 oz (2)",
+   "shelf": 4,
+   "pre": 4,
+   "pay": 4,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "2 for $4.",
+   "src": "I Heart Kroger",
+   "url": "https://www.iheartkroger.com/kroger-ad-coupons-week-of-12-16-to-12-29-new-mega-sale/",
+   "tax": false
+  },
+  {
+   "id": "1222b-k10",
+   "store": "Kroger",
+   "cat": "Food & snacks",
+   "title": "Kerrygold Butter 8 oz",
+   "shelf": 3.99,
+   "pre": 3.99,
+   "pay": 3.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "Sale price, no coupon.",
+   "src": "I Heart Kroger",
+   "url": "https://www.iheartkroger.com/kroger-ad-coupons-week-of-12-16-to-12-29-new-mega-sale/",
+   "tax": false
+  },
+  {
+   "id": "1222b-k11",
+   "store": "Kroger",
+   "cat": "Food & snacks",
+   "title": "Kroger Red or Gold Potatoes 5 lb bag",
+   "shelf": 3.99,
+   "pre": 3.99,
+   "pay": 3.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "Sale price, no coupon.",
+   "src": "I Heart Kroger",
+   "url": "https://www.iheartkroger.com/kroger-ad-coupons-week-of-12-16-to-12-29-new-mega-sale/",
+   "tax": false
+  },
+  {
+   "id": "1222b-m1",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Meijer Canned Corn, Green Beans or Peas 15 oz",
+   "shelf": 0.89,
+   "pre": 0.49,
+   "pay": 0.49,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "store",
+   "how": "Price on meijer.com. No coupon needed.",
+   "src": "Meijer",
+   "url": "https://www.meijer.com/shopping/collections/fresh-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1222b-m2",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Fresh Cranberries 12 oz",
+   "shelf": 2.49,
+   "pre": 0.99,
+   "pay": 0.99,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "store",
+   "how": "Price on meijer.com. No coupon needed.",
+   "src": "Meijer",
+   "url": "https://www.meijer.com/shopping/collections/fresh-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1222b-m3",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Stove Top Stuffing Mix 6 oz",
+   "shelf": 2.99,
+   "pre": 1.79,
+   "pay": 1.79,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "store",
+   "how": "Price on meijer.com. No coupon needed.",
+   "src": "Meijer",
+   "url": "https://www.meijer.com/shopping/collections/fresh-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1222b-m4",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Simply Lemonade 52 oz",
+   "shelf": 3.29,
+   "pre": 1.99,
+   "pay": 1.99,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "store",
+   "how": "Price on meijer.com. No coupon needed.",
+   "src": "Meijer",
+   "url": "https://www.meijer.com/shopping/collections/fresh-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1222b-m5",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Rice Chex Cereal (2)",
+   "shelf": 8.78,
+   "pre": 5,
+   "pay": 5,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "store",
+   "how": "2 for $5. Check mPerks for an extra offer.",
+   "src": "Meijer",
+   "url": "https://www.meijer.com/shopping/collections/fresh-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1222b-m6",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Coca-Cola or Diet Coke 12 oz 24-pack",
+   "shelf": 15.49,
+   "pre": 9.99,
+   "pay": 12.39,
+   "back": [
+    {
+     "label": "Can deposit",
+     "amount": 2.4
+    }
+   ],
+   "exp": "2026-12-24",
+   "area": "store",
+   "how": "Price on meijer.com. No coupon needed.",
+   "src": "Meijer",
+   "url": "https://www.meijer.com/shopping/collections/fresh-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1222b-m7",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Meijer Turkey Gravy 10.5 oz",
+   "shelf": 1.39,
+   "pre": 0.89,
+   "pay": 0.89,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "store",
+   "how": "Price on meijer.com. No coupon needed.",
+   "src": "Meijer",
+   "url": "https://www.meijer.com/shopping/collections/fresh-weekly-ad",
+   "tax": false,
+   "also": [
+    {
+     "src": "WeeklyAd.io",
+     "url": "https://www.weeklyad.io/meijer"
+    }
+   ]
+  },
+  {
+   "id": "1222b-m8",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Campbell's Cream of Chicken, Mushroom or Tomato Soup 10.5 oz",
+   "shelf": 1.49,
+   "pre": 1,
+   "pay": 1,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "store",
+   "how": "Price on meijer.com. Check mPerks for an extra offer.",
+   "src": "Meijer",
+   "url": "https://www.meijer.com/shopping/collections/fresh-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1222b-m9",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Campbell's French Onion Soup 10.5 oz (4)",
+   "shelf": 8.36,
+   "pre": 6,
+   "pay": 6,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "store",
+   "how": "4 for $6. Check mPerks for an extra offer.",
+   "src": "Meijer",
+   "url": "https://www.meijer.com/shopping/collections/fresh-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1222b-m10",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Meijer Salted Butter 4 sticks",
+   "shelf": 3.49,
+   "pre": 2.49,
+   "pay": 2.49,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "store",
+   "how": "Price on meijer.com. No coupon needed.",
+   "src": "Meijer",
+   "url": "https://www.meijer.com/shopping/collections/fresh-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1222b-m11",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Coffee Mate French Vanilla Creamer 32 oz (2)",
+   "shelf": 8.38,
+   "pre": 6,
+   "pay": 6,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "store",
+   "how": "2 for $6.",
+   "src": "Meijer",
+   "url": "https://www.meijer.com/shopping/collections/fresh-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1222b-m12",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Oikos Triple Zero Yogurt 4-pack (2)",
+   "shelf": 10.98,
+   "pre": 8,
+   "pay": 8,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "store",
+   "how": "2 for $8.",
+   "src": "Meijer",
+   "url": "https://www.meijer.com/shopping/collections/fresh-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1222b-m13",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Miracle Whip 30 oz",
+   "shelf": 5.89,
+   "pre": 4.49,
+   "pay": 4.49,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "store",
+   "how": "Price on meijer.com. No coupon needed.",
+   "src": "Meijer",
+   "url": "https://www.meijer.com/shopping/collections/fresh-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1222b-m14",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Meijer Golden Rounds Crackers 13.7 oz",
+   "shelf": 3.29,
+   "pre": 2.49,
+   "pay": 2.49,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "store",
+   "how": "Price on meijer.com. No coupon needed.",
+   "src": "Meijer",
+   "url": "https://www.meijer.com/shopping/collections/fresh-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1222b-m15",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Meijer All-Purpose Flour 5 lb",
+   "shelf": 2.59,
+   "pre": 1.99,
+   "pay": 1.99,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "store",
+   "how": "Price on meijer.com. No coupon needed.",
+   "src": "Meijer",
+   "url": "https://www.meijer.com/shopping/collections/fresh-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1222b-m16",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Betty Crocker Fudge Brownie Mix 16.3 oz (3)",
+   "shelf": 6.27,
+   "pre": 5,
+   "pay": 5,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "store",
+   "how": "3 for $5. Check mPerks for an extra offer.",
+   "src": "Meijer",
+   "url": "https://www.meijer.com/shopping/collections/fresh-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1222b-m17",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Frederik's by Meijer Pasta 8 to 12 oz",
+   "shelf": 5.39,
+   "pre": 2.99,
+   "pay": 2.99,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "store",
+   "how": "Weekly ad price. Manicotti, jumbo shells, nested or egg pasta.",
+   "src": "WeeklyAd.io",
+   "url": "https://www.weeklyad.io/meijer",
+   "tax": false
+  },
+  {
+   "id": "1222b-m18",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Yellow Onions 3 lb bag, or Celery",
+   "shelf": 1,
+   "pre": 1,
+   "pay": 1,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "store",
+   "how": "Weekly ad price.",
+   "src": "WeeklyAd.io",
+   "url": "https://www.weeklyad.io/meijer",
+   "tax": false
+  },
+  {
+   "id": "1222b-a1",
+   "store": "ALDI",
+   "cat": "Home",
+   "title": "Merry Moments Gift Wrap Box",
+   "shelf": 9.99,
+   "pre": 9.99,
+   "pay": 9.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "In stores from Wednesday, Dec 23, while it lasts. ALDI takes no coupons.",
+   "src": "Aldi Reviewer",
+   "url": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/",
+   "tax": true,
+   "also": [
+    {
+     "src": "ALDI",
+     "url": "https://www.aldi.us/store/aldi/collections/rc-af-all-aldi-finds-featured-12-23-26"
+    }
+   ]
+  },
+  {
+   "id": "1222b-a2",
+   "store": "ALDI",
+   "cat": "Home",
+   "title": "Merry Moments Ornament Storage Box",
+   "shelf": 9.99,
+   "pre": 9.99,
+   "pay": 9.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "In stores from Wednesday, Dec 23, while it lasts. ALDI takes no coupons.",
+   "src": "Aldi Reviewer",
+   "url": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/",
+   "tax": true,
+   "also": [
+    {
+     "src": "ALDI",
+     "url": "https://www.aldi.us/store/aldi/collections/rc-af-all-aldi-finds-featured-12-23-26"
+    }
+   ]
+  },
+  {
+   "id": "1222b-a3",
+   "store": "ALDI",
+   "cat": "Home",
+   "title": "Crofton Acacia Bowl",
+   "shelf": 12.99,
+   "pre": 12.99,
+   "pay": 12.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "In stores from Wednesday, Dec 23, while it lasts. ALDI takes no coupons.",
+   "src": "Aldi Reviewer",
+   "url": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/",
+   "tax": true,
+   "also": [
+    {
+     "src": "ALDI",
+     "url": "https://www.aldi.us/store/aldi/collections/rc-af-all-aldi-finds-featured-12-23-26"
+    }
+   ]
+  },
+  {
+   "id": "1222b-a4",
+   "store": "ALDI",
+   "cat": "Home",
+   "title": "Crofton Wire Banana Hanger Basket",
+   "shelf": 12.99,
+   "pre": 12.99,
+   "pay": 12.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "In stores from Wednesday, Dec 23, while it lasts. ALDI takes no coupons.",
+   "src": "Aldi Reviewer",
+   "url": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/",
+   "tax": true,
+   "also": [
+    {
+     "src": "ALDI",
+     "url": "https://www.aldi.us/store/aldi/collections/rc-af-all-aldi-finds-featured-12-23-26"
+    }
+   ]
+  },
+  {
+   "id": "1222b-a5",
+   "store": "ALDI",
+   "cat": "Home",
+   "title": "Kirkton House Down Alternative Bed Pillow",
+   "shelf": 8.99,
+   "pre": 8.99,
+   "pay": 8.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "In stores from Wednesday, Dec 23, while it lasts. ALDI takes no coupons.",
+   "src": "Aldi Reviewer",
+   "url": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/",
+   "tax": true,
+   "also": [
+    {
+     "src": "ALDI",
+     "url": "https://www.aldi.us/store/aldi/collections/rc-af-all-aldi-finds-featured-12-23-26"
+    }
+   ]
+  },
+  {
+   "id": "1222b-a6",
+   "store": "ALDI",
+   "cat": "Baby",
+   "title": "Melii Spin or Snack Container",
+   "shelf": 3.99,
+   "pre": 3.99,
+   "pay": 3.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "In stores from Wednesday, Dec 23, while it lasts. ALDI takes no coupons.",
+   "src": "Aldi Reviewer",
+   "url": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/",
+   "tax": true,
+   "also": [
+    {
+     "src": "ALDI",
+     "url": "https://www.aldi.us/store/aldi/collections/rc-af-all-aldi-finds-featured-12-23-26"
+    }
+   ]
+  },
+  {
+   "id": "1222b-a7",
+   "store": "ALDI",
+   "cat": "Home",
+   "title": "Crofton Moka Pot",
+   "shelf": 9.99,
+   "pre": 9.99,
+   "pay": 9.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "In stores from Wednesday, Dec 23, while it lasts. ALDI takes no coupons.",
+   "src": "Aldi Reviewer",
+   "url": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/",
+   "tax": true,
+   "also": [
+    {
+     "src": "The Cottage Market",
+     "url": "https://thecottagemarket.com/aldi-finds-december-23/"
+    }
+   ]
+  },
+  {
+   "id": "1222b-a8",
+   "store": "ALDI",
+   "cat": "Home",
+   "title": "Crofton French Press",
+   "shelf": 9.99,
+   "pre": 9.99,
+   "pay": 9.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "In stores from Wednesday, Dec 23, while it lasts. ALDI takes no coupons.",
+   "src": "Aldi Reviewer",
+   "url": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/",
+   "tax": true,
+   "also": [
+    {
+     "src": "The Cottage Market",
+     "url": "https://thecottagemarket.com/aldi-finds-december-23/"
+    }
+   ]
+  },
+  {
+   "id": "1222b-a9",
+   "store": "ALDI",
+   "cat": "Home",
+   "title": "Crofton Ribbed Glass Teapot",
+   "shelf": 9.99,
+   "pre": 9.99,
+   "pay": 9.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "In stores from Wednesday, Dec 23, while it lasts. ALDI takes no coupons.",
+   "src": "Aldi Reviewer",
+   "url": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/",
+   "tax": true,
+   "also": [
+    {
+     "src": "The Cottage Market",
+     "url": "https://thecottagemarket.com/aldi-finds-december-23/"
+    }
+   ]
+  },
+  {
+   "id": "1222b-a10",
+   "store": "ALDI",
+   "cat": "Home",
+   "title": "Kirkton House Queen Flannel Sheets",
+   "shelf": 19.99,
+   "pre": 19.99,
+   "pay": 19.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "In stores from Wednesday, Dec 23, while it lasts. ALDI takes no coupons.",
+   "src": "Aldi Reviewer",
+   "url": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/",
+   "tax": true
+  },
+  {
+   "id": "1222b-a11",
+   "store": "ALDI",
+   "cat": "Home",
+   "title": "Kirkton House Down Alternative Comforter",
+   "shelf": 19.99,
+   "pre": 19.99,
+   "pay": 19.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "In stores from Wednesday, Dec 23, while it lasts. ALDI takes no coupons.",
+   "src": "Aldi Reviewer",
+   "url": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/",
+   "tax": true
+  },
+  {
+   "id": "1222b-a12",
+   "store": "ALDI",
+   "cat": "Home",
+   "title": "Sterilite Latching 64-Quart Box",
+   "shelf": 9.99,
+   "pre": 9.99,
+   "pay": 9.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "In stores from Wednesday, Dec 23, while it lasts. ALDI takes no coupons.",
+   "src": "Aldi Reviewer",
+   "url": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/",
+   "tax": true
+  },
+  {
+   "id": "1222b-a13",
+   "store": "ALDI",
+   "cat": "Home",
+   "title": "Merry Moments Wreath Storage Bag",
+   "shelf": 4.99,
+   "pre": 4.99,
+   "pay": 4.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "In stores from Wednesday, Dec 23, while it lasts. ALDI takes no coupons.",
+   "src": "Aldi Reviewer",
+   "url": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/",
+   "tax": true
+  },
+  {
+   "id": "1222b-a14",
+   "store": "ALDI",
+   "cat": "Clothing",
+   "title": "Children's Character Slippers",
+   "shelf": 4.99,
+   "pre": 4.99,
+   "pay": 4.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "In stores from Wednesday, Dec 23, while it lasts. ALDI takes no coupons.",
+   "src": "Aldi Reviewer",
+   "url": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/",
+   "tax": true
+  },
+  {
+   "id": "1222b-a15",
+   "store": "ALDI",
+   "cat": "Laundry & home",
+   "title": "Scrub Daddy Sponges 3-Pack",
+   "shelf": 3.98,
+   "pre": 3.98,
+   "pay": 3.98,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "In stores from Wednesday, Dec 23, while it lasts. ALDI takes no coupons.",
+   "src": "Aldi Reviewer",
+   "url": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/",
+   "tax": true
+  },
+  {
+   "id": "1222b-a16",
+   "store": "ALDI",
+   "cat": "Beauty",
+   "title": "Lacura Bond Repair Purple Shampoo 8.5 oz",
+   "shelf": 4.99,
+   "pre": 4.99,
+   "pay": 4.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "In stores from Wednesday, Dec 23, while it lasts. ALDI takes no coupons.",
+   "src": "Aldi Reviewer",
+   "url": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/",
+   "tax": true
+  },
+  {
+   "id": "1222b-a17",
+   "store": "ALDI",
+   "cat": "Food & snacks",
+   "title": "Ritz Peanut Butter Cracker Sandwiches 8-pack",
+   "shelf": 3.96,
+   "pre": 3.96,
+   "pay": 3.96,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "In stores from Wednesday, Dec 23, while it lasts. ALDI takes no coupons.",
+   "src": "Aldi Reviewer",
+   "url": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/",
+   "tax": false
+  },
+  {
+   "id": "1222b-a18",
+   "store": "ALDI",
+   "cat": "Food & snacks",
+   "title": "Chex Mix Traditional 10-pack",
+   "shelf": 5.97,
+   "pre": 5.97,
+   "pay": 5.97,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "In stores from Wednesday, Dec 23, while it lasts. ALDI takes no coupons.",
+   "src": "Aldi Reviewer",
+   "url": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/",
+   "tax": false
+  },
+  {
+   "id": "1222b-a19",
+   "store": "ALDI",
+   "cat": "Food & snacks",
+   "title": "Cheez-It Crackers 12-pack",
+   "shelf": 6.99,
+   "pre": 6.99,
+   "pay": 6.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "In stores from Wednesday, Dec 23, while it lasts. ALDI takes no coupons.",
+   "src": "Aldi Reviewer",
+   "url": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/",
+   "tax": false
+  },
+  {
+   "id": "1222b-a20",
+   "store": "ALDI",
+   "cat": "Food & snacks",
+   "title": "Frito-Lay Baked and Popped Variety Pack, 18 bags",
+   "shelf": 9.97,
+   "pre": 9.97,
+   "pay": 9.97,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "In stores from Wednesday, Dec 23, while it lasts. ALDI takes no coupons.",
+   "src": "Aldi Reviewer",
+   "url": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/",
+   "tax": false
+  },
+  {
+   "id": "1222b-a21",
+   "store": "ALDI",
+   "cat": "Meat",
+   "title": "ALDI Premium Angus Meatballs 32 oz",
+   "shelf": 10.99,
+   "pre": 10.99,
+   "pay": 10.99,
+   "back": [],
+   "exp": "2026-12-29",
+   "area": "store",
+   "how": "In stores from Wednesday, Dec 23, while it lasts. ALDI takes no coupons.",
+   "src": "Aldi Reviewer",
+   "url": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-23-2026/",
+   "tax": false
   }
  ]
 }
