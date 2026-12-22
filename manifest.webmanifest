@@ -1,12 +1,12 @@
 {
   "name": "Coupon Command Center",
   "short_name": "Coupons",
-  "description": "Set your cash and get the best haul from this week's checked coupon deals.",
+  "description": "Save more. Shop smarter. The best haul for your cash from this week's checked coupon deals.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#2036e8",
+  "theme_color": "#ffffff",
   "icons": [
     { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },

@@ -15,6 +15,7 @@ If the deals ever go more than five days without a refresh, this repo opens an i
 - `index.html`: the whole site
 - `data/deals.json`: this week's deals
 - `scripts/check.mjs`: checks the deals before they go live
+- `img/`: logo (light, dark and one-line) and the 3D tag
 - `sw.js`, `manifest.webmanifest`, `icons/`: offline copy and home screen icon
 - `.github/workflows/site.yml`: check, publish and late alarm
 

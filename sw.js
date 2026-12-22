@@ -1,6 +1,6 @@
 // Always tries the network first, so deals stay fresh. Falls back to the last copy when there's no signal in the store.
-const C = "coupon-1";
-self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(["./", "data/deals.json"])).catch(() => {})); });
+const C = "coupon-2";
+self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(["./", "data/deals.json", "img/tag.webp"])).catch(() => {})); });
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== C).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener("fetch", e => {
   const u = new URL(e.request.url);
