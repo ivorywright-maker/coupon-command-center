@@ -12,7 +12,7 @@ If the deals ever go more than five days without a refresh, this repo opens an i
 
 ## Asking for a store
 
-On the site, type a store in "Add any store". If it already has deals, they show up right away. If it doesn't, "Request its deals on GitHub" opens an issue here titled "Store request: NAME". The next refresh looks for that store's deals and closes the issue with what it found.
+On the site, type a store in "Add any store". If it already has deals, they show up right away. If it doesn't, "Request its deals on GitHub" opens an issue here titled "Store request: NAME". The next refresh looks for that store's deals and closes the issue once they're on the site.
 
 ## Files
 
