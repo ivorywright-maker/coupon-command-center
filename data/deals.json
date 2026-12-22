@@ -1,0 +1,1603 @@
+{
+ "updated": "2026-12-22",
+ "dg5": [
+  "2000-01-01",
+  "2000-01-01"
+ ],
+ "deals": [
+  {
+   "id": "1220-c1",
+   "store": "CVS",
+   "cat": "Personal care",
+   "title": "Colgate Optic White Sensitive toothpaste 3.8 oz (2)",
+   "shelf": 13.98,
+   "pre": 11.98,
+   "pay": 5.98,
+   "back": [
+    {
+     "amount": 5,
+     "label": "ExtraBucks"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "$5.99 each, clip CVS $6 Optic White coupon, get $5 ExtraBucks (1 per week). $0.49 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-c2",
+   "store": "CVS",
+   "cat": "Laundry & home",
+   "title": "Neutrogena Makeup Remover Wipes 25 ct (2)",
+   "shelf": 13.98,
+   "pre": 13.98,
+   "pay": 9.98,
+   "back": [
+    {
+     "amount": 7,
+     "label": "ExtraBucks"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Clip CVS $4 off 2 Neutrogena wipes, get $7 ExtraBucks (1 per week). $1.49 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-c3",
+   "store": "CVS",
+   "cat": "Beauty",
+   "title": "Maybelline Expert Wear Eyeshadow (2)",
+   "shelf": 9.58,
+   "pre": 9.58,
+   "pay": 6.58,
+   "back": [
+    {
+     "amount": 5,
+     "label": "ExtraBucks"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Clip CVS $3 Maybelline cosmetics coupon, get $5 ExtraBucks. $0.79 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-c4",
+   "store": "CVS",
+   "cat": "Personal care",
+   "title": "Colgate Max Fresh toothpaste 6.3 oz (2)",
+   "shelf": 7.98,
+   "pre": 7.98,
+   "pay": 4.98,
+   "back": [
+    {
+     "amount": 3,
+     "label": "ExtraBucks"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Clip CVS $3 coupon, get $3 ExtraBucks. $0.99 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-c5",
+   "store": "CVS",
+   "cat": "Personal care",
+   "title": "Crest 3D White toothpaste 2.4 oz (2)",
+   "shelf": 8,
+   "pre": 8,
+   "pay": 5,
+   "back": [
+    {
+     "amount": 3,
+     "label": "ExtraBucks"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Clip CVS $3 off 2 Crest pastes, get $3 ExtraBucks. $1 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-c6",
+   "store": "CVS",
+   "cat": "Personal care",
+   "title": "Gillette Foamy Shaving Foam 11 oz (2)",
+   "shelf": 7.38,
+   "pre": 5.54,
+   "pay": 5.54,
+   "back": [
+    {
+     "amount": 3,
+     "label": "ExtraBucks"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "BOGO 50% off, get $3 ExtraBucks. Page says $5.53; register may round to $5.54.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-c7",
+   "store": "CVS",
+   "cat": "Laundry & home",
+   "title": "Lysol Toilet Bowl Cleaner 24 oz (2)",
+   "shelf": 7.98,
+   "pre": 5.99,
+   "pay": 5.99,
+   "back": [
+    {
+     "amount": 3,
+     "label": "ExtraBucks"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "BOGO 50% off, get $3 ExtraBucks. Page says $5.98; register may round to $5.99.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-c8",
+   "store": "CVS",
+   "cat": "Health",
+   "title": "Sensodyne Pronamel Kids toothpaste 4 oz (2)",
+   "shelf": 8.98,
+   "pre": 8.98,
+   "pay": 8.98,
+   "back": [
+    {
+     "amount": 5,
+     "label": "ExtraBucks"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Buy 2, get $5 ExtraBucks. $1.99 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-c9",
+   "store": "CVS",
+   "cat": "Personal care",
+   "title": "Head & Shoulders 2-in-1 12.5 oz (2)",
+   "shelf": 16.78,
+   "pre": 13.98,
+   "pay": 9.98,
+   "back": [
+    {
+     "amount": 5,
+     "label": "ExtraBucks"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "$6.99 each, clip CVS $4 coupon, get $5 ExtraBucks. $2.49 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-c10",
+   "store": "CVS",
+   "cat": "Personal care",
+   "title": "L'Oreal Elvive Shampoo 12.6 oz (2)",
+   "shelf": 10.98,
+   "pre": 10.98,
+   "pay": 7.98,
+   "back": [
+    {
+     "amount": 3,
+     "label": "ExtraBucks"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Clip CVS $3 off 2 Elvive, get $3 ExtraBucks. $2.49 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-c11",
+   "store": "CVS",
+   "cat": "Personal care",
+   "title": "Nexxus Humectress Hair Mask packet (2)",
+   "shelf": 13.98,
+   "pre": 13.98,
+   "pay": 13.98,
+   "back": [
+    {
+     "amount": 8,
+     "label": "ExtraBucks"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Buy 2, get $8 ExtraBucks. $2.99 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-c12",
+   "store": "CVS",
+   "cat": "Health",
+   "title": "Durex Tropical Condoms 12 ct (1)",
+   "shelf": 14.99,
+   "pre": 14.99,
+   "pay": 14.99,
+   "back": [
+    {
+     "amount": 9,
+     "label": "ExtraBucks"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Get $9 ExtraBucks.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-c13",
+   "store": "CVS",
+   "cat": "Beauty",
+   "title": "Clairol Textures & Tones hair color (2)",
+   "shelf": 14.58,
+   "pre": 14.58,
+   "pay": 11.58,
+   "back": [
+    {
+     "amount": 6,
+     "label": "ExtraBucks"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Clip CVS $3 off 1 box, get $6 ExtraBucks. $2.79 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-c16",
+   "store": "CVS",
+   "cat": "Laundry & home",
+   "title": "Tide Liquid 29 oz + Tide 84 oz + Downy Unstoppables 13.4 oz",
+   "shelf": 32.47,
+   "pre": 32.47,
+   "pay": 23.47,
+   "back": [
+    {
+     "amount": 10,
+     "label": "ExtraBucks"
+    },
+    {
+     "amount": 5,
+     "label": "P&G rebate"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Clip CVS $1, $3 and $5 coupons. Spend $30, get $10 ExtraBucks (1 per week) plus $5 P&G rebate. Pick one P&G bundle.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": true,
+   "group": "cvs-pg"
+  },
+  {
+   "id": "1220-c17",
+   "store": "CVS",
+   "cat": "Laundry & home",
+   "title": "Gain 81 oz + Gain Flings 42 ct + Downy 44 oz",
+   "shelf": 32.47,
+   "pre": 32.47,
+   "pay": 26.47,
+   "back": [
+    {
+     "amount": 10,
+     "label": "ExtraBucks"
+    },
+    {
+     "amount": 5,
+     "label": "P&G rebate"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Clip CVS $2, $3 and $1 coupons. Spend $30, get $10 ExtraBucks plus $5 P&G rebate. Pick one P&G bundle.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": true,
+   "group": "cvs-pg"
+  },
+  {
+   "id": "1220-c18",
+   "store": "CVS",
+   "cat": "Laundry & home",
+   "title": "Dawn Platinum 16 oz + Charmin Ultra Soft 6 mega + Bounty 6 double",
+   "shelf": 31.97,
+   "pre": 31.97,
+   "pay": 28.97,
+   "back": [
+    {
+     "amount": 10,
+     "label": "ExtraBucks"
+    },
+    {
+     "amount": 5,
+     "label": "P&G rebate"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Clip CVS $2 Bounty and $1 Charmin. Spend $30, get $10 ExtraBucks plus $5 P&G rebate. Pick one P&G bundle.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": true,
+   "group": "cvs-pg"
+  },
+  {
+   "id": "1220-c19",
+   "store": "CVS",
+   "cat": "Food & snacks",
+   "title": "Cinnamon Toast Crunch 12 oz (2)",
+   "shelf": 5,
+   "pre": 5,
+   "pay": 5,
+   "back": [
+    {
+     "amount": 0.85,
+     "label": "Fetch"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "$2.50 each, must buy 2. $0.85 Fetch.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1220-c20",
+   "store": "CVS",
+   "cat": "Baby",
+   "title": "Huggies Little Movers 25 ct (2)",
+   "shelf": 26.78,
+   "pre": 20.09,
+   "pay": 20.09,
+   "back": [
+    {
+     "amount": 4,
+     "label": "ExtraBucks"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "BOGO 50% off, get $4 ExtraBucks. Page says $20.08.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-c22",
+   "store": "CVS",
+   "cat": "Laundry & home",
+   "title": "All Free & Clear 73 oz, 58 loads (2)",
+   "shelf": 23.98,
+   "pre": 23.98,
+   "pay": 23.98,
+   "back": [
+    {
+     "amount": 6,
+     "label": "ExtraBucks"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Get $6 ExtraBucks. 15 cents a load net.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-c23",
+   "store": "CVS",
+   "cat": "Food & snacks",
+   "title": "Dr Pepper 10 ct cans (3)",
+   "shelf": 28.77,
+   "pre": 19.18,
+   "pay": 22.18,
+   "back": [
+    {
+     "amount": 3,
+     "label": "ExtraBucks"
+    },
+    {
+     "amount": 3,
+     "label": "Can deposit"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Buy 2 get 1 free, get $3 ExtraBucks. Pay includes $3 Michigan deposit (30 cans).",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1220-c24",
+   "store": "CVS",
+   "cat": "Laundry & home",
+   "title": "Bona Premium Microfiber Floor Mop (1)",
+   "shelf": 20.79,
+   "pre": 20.79,
+   "pay": 20.79,
+   "back": [
+    {
+     "amount": 10,
+     "label": "ExtraBucks"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Get $10 ExtraBucks.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-c25",
+   "store": "CVS",
+   "cat": "Beauty",
+   "title": "L'Oreal Revitalift Serum + Moisturizer",
+   "shelf": 46.78,
+   "pre": 46.78,
+   "pay": 41.78,
+   "back": [
+    {
+     "amount": 20,
+     "label": "ExtraBucks"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Clip CVS $5 L'Oreal facial care, get $20 ExtraBucks.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-c26",
+   "store": "CVS",
+   "cat": "Laundry & home",
+   "title": "Total Home Kitchen Trash Bags 13 gal 40 ct (2)",
+   "shelf": 23.78,
+   "pre": 11.89,
+   "pay": 11.89,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "BOGO free.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-w1",
+   "store": "Walgreens",
+   "cat": "Personal care",
+   "title": "Oral-B Dental Floss Picks 75 ct (3)",
+   "shelf": 14.97,
+   "pre": 13.5,
+   "pay": 8.5,
+   "back": [
+    {
+     "amount": 6,
+     "label": "Register Rewards"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "$4.50 each, clip Walgreens $5 off 3 Crest/Oral-B, get $6 Register Rewards. $0.83 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-w2",
+   "store": "Walgreens",
+   "cat": "Personal care",
+   "title": "Colgate MaxFresh toothpaste 6.3 oz (2)",
+   "shelf": 9.58,
+   "pre": 8,
+   "pay": 5,
+   "back": [
+    {
+     "amount": 4,
+     "label": "Register Rewards"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "$4 each, $5 for two after the coupon on the deal page. Get $4 Register Rewards. They count as a manufacturer coupon next trip.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-w3",
+   "store": "Walgreens",
+   "cat": "Personal care",
+   "title": "Head & Shoulders Classic Clean 12.5 oz (2)",
+   "shelf": 21.98,
+   "pre": 14,
+   "pay": 10,
+   "back": [
+    {
+     "amount": 4,
+     "label": "Register Rewards"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "$7 each, clip Walgreens $4 off 2, get $4 Register Rewards. $3 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-w4",
+   "store": "Walgreens",
+   "cat": "Health",
+   "title": "Tampax Pearl 18 ct (2)",
+   "shelf": 14.58,
+   "pre": 10.94,
+   "pay": 10.94,
+   "back": [
+    {
+     "amount": 5,
+     "label": "Register Rewards"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "2nd 50% off, get $5 Register Rewards. Michigan doesn't tax tampons.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1220-w5",
+   "store": "Walgreens",
+   "cat": "Personal care",
+   "title": "Schick Hydro Silk Sensitive Razor (2)",
+   "shelf": 21.98,
+   "pre": 21.98,
+   "pay": 19.98,
+   "back": [
+    {
+     "amount": 10,
+     "label": "Register Rewards"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Clip Walgreens $2 off 1, spend $20 (before coupon), get $10 Register Rewards. Ask if $19.98 after coupon still triggers.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-w6",
+   "store": "Walgreens",
+   "cat": "Personal care",
+   "title": "Edge Sensitive Shave Gel 2 ct (2)",
+   "shelf": 17.58,
+   "pre": 13.19,
+   "pay": 13.19,
+   "back": [
+    {
+     "amount": 5,
+     "label": "Register Rewards"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "BOGO 50% off, spend $10, get $5 Register Rewards.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-w7",
+   "store": "Walgreens",
+   "cat": "Personal care",
+   "title": "Gillette Clear Gel Deodorant 3.8 oz (4)",
+   "shelf": 33.96,
+   "pre": 25.47,
+   "pay": 20.47,
+   "back": [
+    {
+     "amount": 8,
+     "label": "Register Rewards"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "BOGO 50% off, clip Walgreens $5 off 3, get $8 Register Rewards. $3.12 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-w8",
+   "store": "Walgreens",
+   "cat": "Personal care",
+   "title": "Kristin Ess The One Shampoo 10 oz (2)",
+   "shelf": 27.98,
+   "pre": 20.99,
+   "pay": 20.99,
+   "back": [
+    {
+     "amount": 8,
+     "label": "Register Rewards"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "BOGO 50% off, get $8 Register Rewards.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-w9",
+   "store": "Walgreens",
+   "cat": "Laundry & home",
+   "title": "Tide Simply 31 oz, 22 loads (2)",
+   "shelf": 5,
+   "pre": 5,
+   "pay": 5,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "$2.50 each, buy 2+. 11 cents a load.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-w10",
+   "store": "Walgreens",
+   "cat": "Laundry & home",
+   "title": "Walgreens Twist Tie Trash Bags 30 ct (3)",
+   "shelf": 17.97,
+   "pre": 5.99,
+   "pay": 5.99,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Buy 1 get 2 free.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-w11",
+   "store": "Walgreens",
+   "cat": "Food & snacks",
+   "title": "Kellogg's Frosted Flakes 10.9 oz (2)",
+   "shelf": 11.98,
+   "pre": 5.99,
+   "pay": 5.99,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "BOGO free. $3 each (DG is $1.50 with coupon).",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1220-d1",
+   "store": "Dollar General",
+   "cat": "Laundry & home",
+   "title": "Febreze Bathroom Air Freshener (1)",
+   "shelf": 3.5,
+   "pre": 3.5,
+   "pay": 1,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Clip $2.50 DG app coupon.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/dollar-general-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-d2",
+   "store": "Dollar General",
+   "cat": "Food & snacks",
+   "title": "Kellogg's Frosted Flakes 10.9 oz (4)",
+   "shelf": 15.4,
+   "pre": 8,
+   "pay": 6,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "4 for $8, print two $1/2 Kellogg's cereal coupons. $1.50 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/dollar-general-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1220-d3",
+   "store": "Dollar General",
+   "cat": "Laundry & home",
+   "title": "All Free Clear 30 oz, 24 loads (3)",
+   "shelf": 15,
+   "pre": 15,
+   "pay": 8,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Clip DG $3 off $15 All/Persil/Purex/Snuggle and $4 off 2 liquid detergents. $2.67 each. If the register takes only one, still under $3.70 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/dollar-general-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-d4",
+   "store": "Dollar General",
+   "cat": "Laundry & home",
+   "title": "Gain Liquid 39 oz, 29 loads (3)",
+   "shelf": 15,
+   "pre": 15,
+   "pay": 10,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Clip DG 3 for $10 Gain coupon. 11 cents a load.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/dollar-general-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-d5",
+   "store": "Dollar General",
+   "cat": "Laundry & home",
+   "title": "Finish Powerball Tabs 18 ct (1)",
+   "shelf": 5,
+   "pre": 5,
+   "pay": 3,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Clip $2 DG app coupon.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/dollar-general-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-d6",
+   "store": "Dollar General",
+   "cat": "Laundry & home",
+   "title": "Suavitel Fabric Softener 25 oz (1)",
+   "shelf": 2.75,
+   "pre": 2.75,
+   "pay": 2.25,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Clip $0.50 DG app coupon.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/dollar-general-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-d7",
+   "store": "Dollar General",
+   "cat": "Laundry & home",
+   "title": "Tide Rescue Stain Remover 22 oz (1)",
+   "shelf": 3.95,
+   "pre": 3.95,
+   "pay": 3.95,
+   "back": [
+    {
+     "amount": 1.7,
+     "label": "Fetch"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "$1.70 Fetch.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/dollar-general-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-d8",
+   "store": "Dollar General",
+   "cat": "Personal care",
+   "title": "Oral-B Glide Floss Picks 75 ct (3)",
+   "shelf": 12,
+   "pre": 12,
+   "pay": 7,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Clip DG $5 off 3 Crest/Oral-B. $2.33 each. Walgreens is cheaper net with Register Rewards.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/dollar-general-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-d9",
+   "store": "Dollar General",
+   "cat": "Food & snacks",
+   "title": "Dasani Water 16.9 oz 24 ct (1)",
+   "shelf": 5.75,
+   "pre": 5.75,
+   "pay": 3.75,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Clip $2 DG app coupon. No Michigan deposit on water.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/dollar-general-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1220-d10",
+   "store": "Dollar General",
+   "cat": "Food & snacks",
+   "title": "DiGiorno Rising Crust Pepperoni 24.7 oz + Pepsi 2 L",
+   "shelf": 8.7,
+   "pre": 8.7,
+   "pay": 5.85,
+   "back": [
+    {
+     "amount": 0.1,
+     "label": "Can deposit"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Clip DG coupon for free Pepsi 2 L with a DiGiorno. Pay includes 10 cent deposit.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/dollar-general-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1220-d11",
+   "store": "Dollar General",
+   "cat": "Food & snacks",
+   "title": "Velveeta Cheese 16 oz (3)",
+   "shelf": 15,
+   "pre": 15,
+   "pay": 10,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Spend $15 on Velveeta/Swanson, save $5. $3.33 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/dollar-general-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1220-d12",
+   "store": "Dollar General",
+   "cat": "Laundry & home",
+   "title": "True Living Soft Family Rolls TP 12 ct (1)",
+   "shelf": 4.75,
+   "pre": 4.75,
+   "pay": 4.5,
+   "back": [],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "Clip $0.25 DG app coupon.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/dollar-general-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-d13",
+   "store": "Dollar General",
+   "cat": "Food & snacks",
+   "title": "Dr Pepper 12 oz 12-pack (3)",
+   "shelf": 27,
+   "pre": 15,
+   "pay": 18.6,
+   "back": [
+    {
+     "amount": 3.6,
+     "label": "Can deposit"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "adrian",
+   "how": "3 for $15. Pay includes $3.60 Michigan deposit (36 cans).",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/dollar-general-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1220-a1",
+   "store": "Walmart",
+   "cat": "Food & snacks",
+   "title": "Kinder Chocolate Bars 4 ct (1)",
+   "shelf": 1.27,
+   "pre": 1.27,
+   "pay": 1.27,
+   "back": [
+    {
+     "amount": 1.27,
+     "label": "Walmart Cash"
+    }
+   ],
+   "exp": "",
+   "area": "adrian",
+   "how": "Clip $1.27 Walmart Cash in the app, pay with Walmart Pay. No end date posted.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/couponing/freebies-and-moneymakers",
+   "tax": false
+  },
+  {
+   "id": "1220-a2",
+   "store": "Walmart",
+   "cat": "Laundry & home",
+   "title": "Tide To Go Jumbo Stain Pen (1)",
+   "shelf": 5.97,
+   "pre": 5.97,
+   "pay": 5.97,
+   "back": [
+    {
+     "amount": 5.97,
+     "label": "Fetch"
+    }
+   ],
+   "exp": "",
+   "area": "adrian",
+   "how": "100% back in Fetch. Fetch may allow one Tide To Go offer: pick one pen. No end date posted.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/couponing/freebies-and-moneymakers",
+   "tax": true,
+   "group": "tidetogo"
+  },
+  {
+   "id": "1220-a3",
+   "store": "Walmart",
+   "cat": "Food & snacks",
+   "title": "Good Warrior Beef Stick 1 oz (2)",
+   "shelf": 5.12,
+   "pre": 5.12,
+   "pay": 5.12,
+   "back": [
+    {
+     "amount": 5.12,
+     "label": "Fetch"
+    }
+   ],
+   "exp": "",
+   "area": "adrian",
+   "how": "$2.56 each, Fetch $2.56 each, limit 2. No end date posted.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/couponing/freebies-and-moneymakers",
+   "tax": false
+  },
+  {
+   "id": "1220-t1",
+   "store": "Target",
+   "cat": "Laundry & home",
+   "title": "Tide To Go Frosted Cranberry Pen 0.33 oz (1)",
+   "shelf": 3.49,
+   "pre": 3.49,
+   "pay": 3.49,
+   "back": [
+    {
+     "amount": 3.32,
+     "label": "Fetch"
+    }
+   ],
+   "exp": "2026-12-31",
+   "area": "online",
+   "how": "Order on Target.com or pick up near Toledo. Fetch pays what the tracker lists ($3.32, the Circle Card price). Pick one Tide To Go pen.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/couponing/freebies-and-moneymakers",
+   "tax": true,
+   "st": "OH",
+   "group": "tidetogo"
+  },
+  {
+   "id": "1220-t2",
+   "store": "Target",
+   "cat": "Laundry & home",
+   "title": "Tide To Go Luxe Pen 0.33 oz (1)",
+   "shelf": 5.99,
+   "pre": 5.99,
+   "pay": 5.99,
+   "back": [
+    {
+     "amount": 5.69,
+     "label": "Fetch"
+    }
+   ],
+   "exp": "2026-12-31",
+   "area": "online",
+   "how": "Order on Target.com or pick up near Toledo. Fetch $5.69 (Circle Card price). Pick one Tide To Go pen.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/couponing/freebies-and-moneymakers",
+   "tax": true,
+   "st": "OH",
+   "group": "tidetogo"
+  },
+  {
+   "id": "1220-t3",
+   "store": "Target",
+   "cat": "Laundry & home",
+   "title": "Downy Refresh Fabric Sheets 30 ct (1)",
+   "shelf": 9.99,
+   "pre": 9.99,
+   "pay": 9.99,
+   "back": [
+    {
+     "amount": 9.49,
+     "label": "Fetch"
+    }
+   ],
+   "exp": "2026-12-31",
+   "area": "online",
+   "how": "Order on Target.com or pick up near Toledo. Fetch $9.49 (Circle Card price); white neroli or crisp linen, pick one.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/couponing/freebies-and-moneymakers",
+   "tax": true,
+   "st": "OH"
+  },
+  {
+   "id": "1220-r1",
+   "store": "Kroger",
+   "cat": "Food & snacks",
+   "title": "Chomps Original Beef Stick 1.15 oz (1)",
+   "shelf": 2.99,
+   "pre": 2.5,
+   "pay": 2.5,
+   "back": [
+    {
+     "amount": 2.79,
+     "label": "Ibotta"
+    }
+   ],
+   "exp": "2026-12-31",
+   "area": "toledo",
+   "how": "Add $2.79 Ibotta offer first. 29 cent moneymaker.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/couponing/freebies-and-moneymakers",
+   "tax": false,
+   "st": "OH"
+  },
+  {
+   "id": "1220-o1",
+   "store": "Office Depot",
+   "cat": "Electronics",
+   "title": "Duracell Coppertop AAA 16 ct (1)",
+   "shelf": 21.99,
+   "pre": 21.99,
+   "pay": 21.99,
+   "back": [
+    {
+     "amount": 21.99,
+     "label": "Office Depot rewards"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "online",
+   "how": "Order on officedepot.com or go to a Toledo-area store. 100% back in Office Depot rewards (store credit), limit 2. Some are member-only offers that may not show for you.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/couponing/freebies-and-moneymakers",
+   "tax": true,
+   "st": "OH"
+  },
+  {
+   "id": "1220-o2",
+   "store": "Office Depot",
+   "cat": "Electronics",
+   "title": "Duracell Coppertop AA 24 ct (1)",
+   "shelf": 29.99,
+   "pre": 29.99,
+   "pay": 29.99,
+   "back": [
+    {
+     "amount": 29.99,
+     "label": "Office Depot rewards"
+    }
+   ],
+   "exp": "2026-12-26",
+   "area": "online",
+   "how": "Order on officedepot.com or go to a Toledo-area store. 100% back in Office Depot rewards, limit 2. Member offers may not show for you.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/couponing/freebies-and-moneymakers",
+   "tax": true,
+   "st": "OH"
+  },
+  {
+   "id": "1220-m1",
+   "store": "Meijer",
+   "cat": "Meat",
+   "title": "Meijer Bone-In Spiral Half Ham, about 8 lb",
+   "shelf": 27.92,
+   "pre": 6.8,
+   "pay": 6.32,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "adrian",
+   "how": "79¢ a pound after the 6¢ mPerks coupon. Limit 2. Your total depends on the weight.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/meijer-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1220-m2",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Kraft Deluxe Mac & Cheese 14 oz (1)",
+   "shelf": 3.19,
+   "pre": 2.49,
+   "pay": 1.49,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "adrian",
+   "how": "Clip $1/1 Meijer app coupon (Kraft Deluxe or Velveeta Shells 9.4-14 oz).",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/meijer-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1220-m3",
+   "store": "Meijer",
+   "cat": "Meat",
+   "title": "Bob Evans Original Pork Sausage Roll 16 oz (1)",
+   "shelf": 4.49,
+   "pre": 3.49,
+   "pay": 2.99,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "adrian",
+   "how": "Clip $0.50 Meijer app coupon.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/meijer-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1220-m4",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Hellmann's Real Mayonnaise 30 oz (1)",
+   "shelf": 6.89,
+   "pre": 5.99,
+   "pay": 3.99,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "adrian",
+   "how": "Clip $2/1 Meijer app coupon (30 oz or 20 oz squeeze).",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/meijer-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1220-m5",
+   "store": "Meijer",
+   "cat": "Laundry & home",
+   "title": "Mr. Clean All Purpose Cleaner 41 oz (1)",
+   "shelf": 6.29,
+   "pre": 5.99,
+   "pay": 3.99,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "adrian",
+   "how": "Clip $2 Meijer coupon.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/meijer-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-m6",
+   "store": "Meijer",
+   "cat": "Meat",
+   "title": "Oscar Mayer Hardwood Smoked Bacon 16 oz (2)",
+   "shelf": 16.78,
+   "pre": 8.39,
+   "pay": 8.39,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "adrian",
+   "how": "Buy 1 get 1 free. $4.20 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/meijer-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1220-m7",
+   "store": "Meijer",
+   "cat": "Personal care",
+   "title": "Vaseline Cocoa Radiant Body Lotion 32 oz (2)",
+   "shelf": 20.98,
+   "pre": 20.98,
+   "pay": 10.49,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "adrian",
+   "how": "Clip the buy 1 get 1 free Vaseline Meijer app coupon (10-32 oz). $5.25 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/meijer-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-m8",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Pillsbury Cookie Dough 20 ct (5)",
+   "shelf": 20.95,
+   "pre": 12.57,
+   "pay": 11.57,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "adrian",
+   "how": "Buy 3 get 2 free, clip $1/2 Pillsbury Meijer app coupon. $2.31 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/meijer-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1220-m9",
+   "store": "Meijer",
+   "cat": "Baby",
+   "title": "Luvs Platinum Protection Size 5, 72 ct (1)",
+   "shelf": 18.99,
+   "pre": 17.99,
+   "pay": 14.99,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "adrian",
+   "how": "Clip $3/1 Meijer app coupon (46-116 ct).",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/meijer-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-m10",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Pompeian Smooth Extra Virgin Olive Oil 24 oz (2)",
+   "shelf": 27.98,
+   "pre": 13.99,
+   "pay": 13.99,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "adrian",
+   "how": "Buy 1 get 1 free. $7 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/meijer-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1220-s1",
+   "store": "Sam's Club",
+   "cat": "Laundry & home",
+   "title": "Gain Liquid Detergent 151 oz, 115 loads (1)",
+   "shelf": 14.98,
+   "pre": 14.98,
+   "pay": 11.98,
+   "back": [],
+   "exp": "2026-12-29",
+   "member": true,
+   "area": "toledo",
+   "how": "Comes off at checkout for members. $3 off. About 10¢ a load.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/sams-club-monthly-ad",
+   "tax": true,
+   "st": "OH"
+  },
+  {
+   "id": "1220-s2",
+   "store": "Sam's Club",
+   "cat": "Laundry & home",
+   "title": "Finish Quantum Plus Dishwasher Pods 114 ct (1)",
+   "shelf": 19.98,
+   "pre": 19.98,
+   "pay": 14.98,
+   "back": [],
+   "exp": "2026-12-29",
+   "member": true,
+   "area": "toledo",
+   "how": "Comes off at checkout for members. $5 off. About 13¢ a pod.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/sams-club-monthly-ad",
+   "tax": true,
+   "st": "OH"
+  },
+  {
+   "id": "1220-s3",
+   "store": "Sam's Club",
+   "cat": "Laundry & home",
+   "title": "Tide Pods 156 ct (1)",
+   "shelf": 29.98,
+   "pre": 29.98,
+   "pay": 23.98,
+   "back": [],
+   "exp": "2026-12-29",
+   "member": true,
+   "area": "toledo",
+   "how": "Comes off at checkout for members. $6 off. About 15¢ a load.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/sams-club-monthly-ad",
+   "tax": true,
+   "st": "OH"
+  },
+  {
+   "id": "1220-s4",
+   "store": "Sam's Club",
+   "cat": "Laundry & home",
+   "title": "Bounty Paper Towels 12 ct (1)",
+   "shelf": 25.68,
+   "pre": 25.68,
+   "pay": 20.68,
+   "back": [],
+   "exp": "2026-12-29",
+   "member": true,
+   "area": "toledo",
+   "how": "Comes off at checkout for members. $5 off.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/sams-club-monthly-ad",
+   "tax": true,
+   "st": "OH"
+  },
+  {
+   "id": "1220-s5",
+   "store": "Sam's Club",
+   "cat": "Laundry & home",
+   "title": "Charmin Ultra Soft 32 ct (1)",
+   "shelf": 29.38,
+   "pre": 29.38,
+   "pay": 24.38,
+   "back": [],
+   "exp": "2026-12-29",
+   "member": true,
+   "area": "toledo",
+   "how": "Comes off at checkout for members. $5 off.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/sams-club-monthly-ad",
+   "tax": true,
+   "st": "OH"
+  },
+  {
+   "id": "1220-s6",
+   "store": "Sam's Club",
+   "cat": "Personal care",
+   "title": "Softsoap Antibacterial Hand Soap 11.25 oz, 4 pk (1)",
+   "shelf": 9.48,
+   "pre": 9.48,
+   "pay": 7.48,
+   "back": [],
+   "exp": "2026-12-29",
+   "member": true,
+   "area": "toledo",
+   "how": "Comes off at checkout for members. $2 off.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/sams-club-monthly-ad",
+   "tax": true,
+   "st": "OH"
+  },
+  {
+   "id": "1220-s7",
+   "store": "Sam's Club",
+   "cat": "Personal care",
+   "title": "Old Spice Body Wash 34.3 oz, 2 pk (1)",
+   "shelf": 15.98,
+   "pre": 15.98,
+   "pay": 12.98,
+   "back": [],
+   "exp": "2026-12-29",
+   "member": true,
+   "area": "toledo",
+   "how": "Comes off at checkout for members. $3 off.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/sams-club-monthly-ad",
+   "tax": true,
+   "st": "OH"
+  },
+  {
+   "id": "1220-s8",
+   "store": "Sam's Club",
+   "cat": "Personal care",
+   "title": "Garnier Fructis Shampoo & Conditioner 40 oz, 2 ct (1)",
+   "shelf": 17.78,
+   "pre": 17.78,
+   "pay": 13.78,
+   "back": [],
+   "exp": "2026-12-29",
+   "member": true,
+   "area": "toledo",
+   "how": "Comes off at checkout for members. $4 off.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/sams-club-monthly-ad",
+   "tax": true,
+   "st": "OH"
+  },
+  {
+   "id": "1220-s9",
+   "store": "Sam's Club",
+   "cat": "Food & snacks",
+   "title": "Campbell's Chicken Noodle Soup 10.75 oz, 12 ct (1)",
+   "shelf": 13.88,
+   "pre": 13.88,
+   "pay": 10.98,
+   "back": [],
+   "exp": "2026-12-29",
+   "member": true,
+   "area": "toledo",
+   "how": "Comes off at checkout for members. $2.90 off. About 92¢ a can.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/sams-club-monthly-ad",
+   "tax": false,
+   "st": "OH"
+  },
+  {
+   "id": "1220-s10",
+   "store": "Sam's Club",
+   "cat": "Food & snacks",
+   "title": "Kellogg's Rice Krispies 36.3 oz (1)",
+   "shelf": 7.98,
+   "pre": 7.98,
+   "pay": 5.98,
+   "back": [],
+   "exp": "2026-12-29",
+   "member": true,
+   "area": "toledo",
+   "how": "Comes off at checkout for members. $2 off.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/sams-club-monthly-ad",
+   "tax": false,
+   "st": "OH"
+  },
+  {
+   "id": "1220-s11",
+   "store": "Sam's Club",
+   "cat": "Food & snacks",
+   "title": "Bisquick Pancake & Baking Mix 96 oz (1)",
+   "shelf": 7.28,
+   "pre": 7.28,
+   "pay": 5.28,
+   "back": [],
+   "exp": "2026-12-29",
+   "member": true,
+   "area": "toledo",
+   "how": "Comes off at checkout for members. $2 off.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/sams-club-monthly-ad",
+   "tax": false,
+   "st": "OH"
+  },
+  {
+   "id": "1220-s12",
+   "store": "Sam's Club",
+   "cat": "Food & snacks",
+   "title": "Folgers Classic Roast Ground Coffee 43.5 oz (1)",
+   "shelf": 17.88,
+   "pre": 17.88,
+   "pay": 13.88,
+   "back": [],
+   "exp": "2026-12-29",
+   "member": true,
+   "area": "toledo",
+   "how": "Comes off at checkout for members. $4 off.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/sams-club-monthly-ad",
+   "tax": false,
+   "st": "OH"
+  },
+  {
+   "id": "1220-s13",
+   "store": "Sam's Club",
+   "cat": "Food & snacks",
+   "title": "Hillshire Farm Lit'l Smokies 3 lb (1)",
+   "shelf": 8.98,
+   "pre": 8.98,
+   "pay": 6.98,
+   "back": [],
+   "exp": "2026-12-29",
+   "member": true,
+   "area": "toledo",
+   "how": "Comes off at checkout for members. $2 off.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/sams-club-monthly-ad",
+   "tax": false,
+   "st": "OH"
+  },
+  {
+   "id": "1220-s14",
+   "store": "Sam's Club",
+   "cat": "Baby",
+   "title": "Pampers Cruisers 360 Diapers, sizes 4-7, 100 ct (1)",
+   "shelf": 42.98,
+   "pre": 42.98,
+   "pay": 35.98,
+   "back": [],
+   "exp": "2026-12-29",
+   "member": true,
+   "area": "toledo",
+   "how": "Comes off at checkout for members. $7 off.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/sams-club-monthly-ad",
+   "tax": true,
+   "st": "OH"
+  },
+  {
+   "id": "1220-m11",
+   "store": "Meijer",
+   "cat": "Laundry & home",
+   "title": "Scott 1000 20 ct + Lysol Laundry 90 oz + Cottonelle 12 mega + Finish 32 ct",
+   "shelf": 50.46,
+   "pre": 50.46,
+   "pay": 28.46,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "adrian",
+   "how": "Clip Meijer app $1 Scott, $2 Lysol, $2 Cottonelle, $2 Finish, and $15 off $50 on these brands. $7.12 each. If the $15/$50 counts after coupons, add a 5th qualifying item.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/meijer-weekly-ad",
+   "tax": true
+  },
+  {
+   "id": "1220-m12",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Wheat Thins Original 8.5 oz (3)",
+   "shelf": 12.87,
+   "pre": 8.58,
+   "pay": 8.58,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "adrian",
+   "how": "Buy 2 get 1 free. $2.86 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/meijer-weekly-ad",
+   "tax": false
+  },
+  {
+   "id": "1220-m13",
+   "store": "Meijer",
+   "cat": "Food & snacks",
+   "title": "Doritos Dinamita Chile Limon 10.75 oz (3)",
+   "shelf": 16.47,
+   "pre": 10.98,
+   "pay": 10.98,
+   "back": [],
+   "exp": "2026-12-24",
+   "area": "adrian",
+   "how": "Buy 2 get 1 free. $3.66 each.",
+   "src": "Krazy Coupon Lady",
+   "url": "https://thekrazycouponlady.com/tips/store-hacks/meijer-weekly-ad",
+   "tax": false
+  }
+ ]
+}
