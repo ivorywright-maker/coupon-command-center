@@ -10,6 +10,10 @@ A scheduled Claude task checks the deals every Sunday and Wednesday morning and 
 
 If the deals ever go more than five days without a refresh, this repo opens an issue called "Deals are late".
 
+## Categories and super savers
+
+The category buttons group the `cat` values: Food is "Food & snacks" and "Meat", Household is "Laundry & home" and "Home", and the rest match by name. A deal gets the orange tag when its real cost, after coupons and rewards, is 70% or more below the regular price, all the way down to free.
+
 ## Asking for a store
 
 On the site, type a store in "Add any store". If it already has deals, they show up right away. If it doesn't, "Request its deals on GitHub" opens an issue here titled "Store request: NAME". The next refresh looks for that store's deals and closes the issue once they're on the site.
