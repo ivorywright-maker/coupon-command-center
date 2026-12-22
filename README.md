@@ -1,6 +1,6 @@
 # Coupon Command Center
 
-Set your cash and get the best haul from this week's checked coupon deals, with a store-by-store checklist.
+Type your ZIP code, set your cash and get the best haul from this week's checked coupon deals, with a store-by-store checklist and a tab for online deals.
 
 Live site: https://ivorywright-maker.github.io/coupon-command-center/
 
@@ -10,10 +10,16 @@ A scheduled Claude task checks the deals every Sunday and Wednesday morning and 
 
 If the deals ever go more than five days without a refresh, this repo opens an issue called "Deals are late".
 
+## Asking for a store
+
+On the site, type a store in "Add any store". If it already has deals, they show up right away. If it doesn't, "Request its deals on GitHub" opens an issue here titled "Store request: NAME". The next refresh looks for that store's deals and closes the issue with what it found.
+
 ## Files
 
 - `index.html`: the whole site
 - `data/deals.json`: this week's deals
+- `data/zip/`: ZIP code to city and map point, split by the first digit
+- `data/near/`: store map points for 27 chains, split into map squares, so the site can find the nearest store without sending the ZIP code anywhere
 - `scripts/check.mjs`: checks the deals before they go live
 - `img/`: logo (light, dark and one-line) and the 3D tag
 - `sw.js`, `manifest.webmanifest`, `icons/`: offline copy and home screen icon
@@ -25,10 +31,16 @@ If the deals ever go more than five days without a refresh, this repo opens an i
 |---|---|
 | `shelf` | Regular price for the whole deal |
 | `pre` | Sale total before coupons |
-| `pay` | Due at the register, before tax, with any can deposit |
+| `pay` | Due at the register, before tax, with Michigan's can deposit. The site takes the deposit out for other states |
 | `back` | Rewards and rebates that come later, as `{label, amount}` |
-| `area` | `adrian`, `toledo` or `online` |
+| `area` | `store`, or `online` for the Online tab |
+| `online` | `true` when a store deal can also be ordered online |
+| `seen` | Online deals only: the day the price was read. They drop off after five days |
 | `exp` | Last day, or empty if none is posted |
 | `group` | Deals that share one coupon or reward, so only one can be picked |
+
+## Data credits
+
+Store locations: [All the Places](https://www.alltheplaces.xyz/) (CC0), December 2026. ZIP codes: the [zipcodes](https://www.npmjs.com/package/zipcodes) package, BSD license in `data/zip/LICENSE`. Sales tax: [Tax Foundation](https://taxfoundation.org/data/all/state/2026-sales-tax-rates-midyear/) state averages.
 
 Independent guide. Not run by, paid by or connected to any store or brand named on the site.

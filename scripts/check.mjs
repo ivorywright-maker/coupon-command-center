@@ -25,7 +25,10 @@ for (const d of deals) {
   if (d.pay > d.pre + dep + 0.011) say(id, `pay ${d.pay} is more than pre ${d.pre} plus deposit`);
   if (d.pre > d.shelf + 0.011) say(id, `pre ${d.pre} is more than shelf ${d.shelf}`);
   if (back > d.pay * 1.5 + 3) say(id, `gets back ${back} on a ${d.pay} purchase; check the math`);
-  if (!["adrian", "toledo", "online"].includes(d.area)) say(id, "area must be adrian, toledo or online");
+  if (!["store", "online"].includes(d.area)) say(id, "area must be store or online");
+  if (d.area === "online" && !isDay(d.seen)) say(id, "online deals need seen, the day the price was read");
+  if (d.online !== undefined && d.online !== true) say(id, "online is true or left out");
+  if (dep && /deposit/i.test(d.how || "")) say(id, "leave the can deposit out of how; the page adds it");
   if (typeof d.tax !== "boolean") say(id, "tax must be true or false");
   if (d.exp !== "" && (!isDay(d.exp) || d.exp < b.updated)) say(id, 'exp must be a date on or after updated, or "" if none is posted');
   if (!/^https:\/\/[^\s"'<>]+$/.test(d.url || "")) say(id, "url must start with https://");
