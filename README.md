@@ -12,7 +12,7 @@ If the deals ever go more than five days without a refresh, this repo opens an i
 
 ## Help on the page
 
-Cash starts at $0 so people enter their own. "Watch how it works" plays the how-to video. Each "?" opens a short explanation by tap, keyboard or hover; the words are in `WHY` in `index.html`. If the layout changes a lot, the video needs filming again.
+Every visit starts at $0 and asks how much you'd like to spend. "Continue my last trip" brings back the last amount and list. A trip with items ticked off, or opened on the Trip tab, stays as it was. "Watch how it works" plays the how-to video. Each "?" opens a short explanation by tap, keyboard or hover; the words are in `WHY` in `index.html`. If the layout changes a lot, the video needs filming again.
 
 ## Categories and super savers
 
